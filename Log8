@@ -1,0 +1,1529 @@
+[LAA] Checking if LAA needs to be patched.
+[LAA] Game is already LAA. Skipping...
+[DLL] Patched Kernel32.GetVersionExA.
+[2026-12-29 00:12:35.574][T24488][SR2 Limit Adjuster] Build 2026-06-01 12:01:21 +03:00 | rev 30 | fe52af3
+[2026-12-29 00:12:35.575][T24488][SR2 Limit Adjuster] Patching weapon store bucket limit to 32 (stride=0x80, block=0x400)
+[2026-12-29 00:12:35.578][T24488][SR2 Limit Adjuster] ExtendedSaves: writer hook installed, loader hook installed.
+[DLL]  --- Welcome to Saints Row 2 JUICED Version: 9.3.2 (commit: 6086a92, built: 2026-12-23 16:02:16 UTC) ---
+[DLL] RUNNING DIRECTORY: C:\Program Files (x86)\Steam\steamapps\common\Saints Row 2\
+[DLL] LOG FILE CREATED: Tue 29 Dec 2026 - 12:12:35AM
+[DLL] --- Juiced Patch by Uzis, Tervel, jason098, Clippy95 and contributors. ---
+[DLL] --- Specs: ---
+CPU: AMD Ryzen Z1 Extreme
+Fossilize ERROR: Failed to parse ApplicationInfoFilter, letting recording go through.
+[DLL] GPU: AMD Radeon Graphics
+[DLL] Calling hooked GetVersionExA.
+[DLL] Hooking WinMain.
+[DLL] QueryPerformance multiplier is 1.000000
+[DLL] No speed-up bug detected. Skipping patch.
+Fossilize ERROR: Failed to parse ApplicationInfoFilter, letting recording go through.
+[D3D9] D3D9 Hook: true
+[Bitmap] Installed owned render-target readbacks (including water).
+[Mempool] Patched permanent to 12582912
+[Mempool] Patched Bitmap_Image_Names_hashtable to 24000
+[Mempool] Patched Bitmap_Image_Names to 73728
+[DLL] SetProcessDPIAware result: TRUE
+[DLL] Fixing Default Texture
+[DLL] We can patch 2x Filtering.
+[MATH] Patching several math functions for better performance: SSE4
+[DLL] Calling Hooked WinMain.
+[DLL] Module name = C:\Program Files (x86)\Steam\steamapps\common\Saints Row 2\sr2_pc.exe
+[DLL] Memory allocated to process at startup = 4095MB, memory free = 3529MB.
+[DLL] Patching openspy.
+[Debug] Patching GameRenderLoop...
+[Debug] Re-writing Debug_Print...
+[RPC] Attempting to initialize Discord RPC...
+[RPC] Discord RPC Initialization failed !!!!!!!!
+[RPC] Error code: 4
+Patched 0x004964D2 -> 0x5754A880 (offset +0x0)
+Patched 0x00498646 -> 0x5754A880 (offset +0x0)
+Patched 0x0049C269 -> 0x5754A880 (offset +0x0)
+Patched 0x0049D979 -> 0x5754A880 (offset +0x0)
+Patched 0x0049D9AB -> 0x5754A8AC (offset +0x2C)
+Patched 0x0049D9BA -> 0x5754A8A8 (offset +0x28)
+Patched 0x0049D9CE -> 0x5754A894 (offset +0x14)
+Patched 0x0049D9D4 -> 0x5754A888 (offset +0x8)
+Patched 0x0049D9E3 -> 0x5754A890 (offset +0x10)
+Patched 0x0049D9EF -> 0x5754A8A4 (offset +0x24)
+Patched 0x0049D9FB -> 0x5754A898 (offset +0x18)
+Patched 0x0049DA07 -> 0x5754A884 (offset +0x4)
+Patched 0x0049DA0D -> 0x5754A88C (offset +0xC)
+Patched 0x0049EAC9 -> 0x5754A8B0 (offset +0x30)
+Patched 0x0049EB0B -> 0x5754A880 (offset +0x0)
+Patched 0x0049EB2F -> 0x5754A8B0 (offset +0x30)
+Patched 0x00DA4E46 -> 0x5754A880 (offset +0x0)
+Patched 0x00DA4E4B -> 0x5754A8B4 (offset +0x34)
+Patched 0x00DA4E50 -> 0x5754A8E8 (offset +0x68)
+Patched 0x00DA4E55 -> 0x5754A91C (offset +0x9C)
+Patched 0x00DA4E5A -> 0x5754A950 (offset +0xD0)
+Patched 0x00DA4E5F -> 0x5754A984 (offset +0x104)
+[Net] NAT Type: Open
+[Net] Fixing Network Adapter Binding...
+[Debug] Changing Lobby List...
+[Debug] Lobby Map 1 Found: sr2_mp_lobby02
+[Debug] Lobby Map 2 Found: sr2_mp_lobby03
+[DLL] Successfully loaded XInput DLL: xinput1_4.dll
+[Mod] Disabling Aim Assist while using mouse...
+[Debug] Replaced Tags controls with TagHook
+[Mod] Patching better player rotation for wardrobes.
+[Mod] Fixed zero-duration animation fade-outs (stale tagging pose).
+[Debug] Patching Better Handbrake Cam...
+[Debug] Patching Better Drive-by Cam...
+[Debug] Allow Toggle Crouch to work while walking...
+[Debug] Disable Camera Lock during climb...
+[Mod] Patching In ReloadDuringSprint...
+[Debug] Patching SR1CrouchCam...
+[Mod] Patching in Weapon Quick Switching...
+[Mod] Patching In TauntCancelling...
+[Mod] Patching In UseWeaponAfterEmpty...
+[Mod] Patching In Better Movement Behavior...
+[Mod] Patching Higher Max Speed...
+[Debug] Expanded perm mesh cpu to 2228224
+[Debug] Expanded animation to 34586624
+[Mod] Disabling Vignette...
+[Mod] Disabling Screen Blur...
+[Debug] FOV Multiplier: 1.000000,
+[DLL] Removing Black Bars.
+[Mod] Making AO Better...
+[DLL] Making ALT-TAB smoother...
+[Debug] ConcurrentRendering enabled for single-player gameplay.
+[Mod] Making loading screens slightly faster.
+[Debug] Patching amount of Shadow job threads to be 4
+[Debug] Setting the shadow map resolution to: 960x960
+[Debug] Window mode: borderless
+[Debug] Enabling better chat...
+[CHN_DBG] address of lua func 0x558AB690
+[Mod] Fixing Audio Device Assignment.
+[DLL] Skipping intros & legal disclaimers.
+[Debug] Adding Custom Key Toggles...
+[Debug] Skipping main menu...
+[Debug] Fixing Frametime issues...
+[Mod] Patching MenuVersionNumber...
+[DLL] Executable profile: sr2_pc.exe -> C:\Program Files (x86)\Steam\steamapps\common\Saints Row 2\loose.txt (configured=false)
+[DLL] Creating cache directory data from C:\Program Files (x86)\Steam\steamapps\common\Saints Row 2\loose.txt
+[DLL] Unable to find directory --mods/snow
+[DLL] Unable to find directory --mods/BDxSWinterMod
+[DLL] Adding contents of directory mods/Camera
+[DLL] Adding contents of directory mods/BlingGFX
+[DLL] Unable to find directory --mods/JUICED - FPS Camera
+[DLL] Unable to find directory --mods/JUICED - Shaders old
+[DLL] Unable to find directory --mods/f13 visual overhaul
+[DLL] Unable to find directory --mods/AWO
+[DLL] Unable to find directory --mods/GOTR
+[DLL] Unable to find directory --mods/wave
+[DLL] Unable to find directory --mods/Steelport in SR2
+[DLL] Unable to find directory --mods/Restored Train Stations
+[DLL] Unable to find directory --mods/M2M
+[DLL] Unable to find directory --mods/JUICED - Model Fixes
+[DLL] Unable to find directory --mods/JUICED - Fixed Moon Skybox
+[DLL] Unable to find directory --mods/JUICED - Donor Glass Shader
+[DLL] Unable to find directory --mods/PS3 Music
+[DLL] Unable to find directory --mods/Black Parachute
+[DLL] Adding contents of directory mods/SafetyDanceRestoration (SDR)
+[DLL] Adding contents of directory mods/(Colour-Coded) Loading Screens v1.0
+[DLL] Adding contents of directory mods/SR2 Shadows mod V1
+[DLL] Adding contents of directory mods/QOL Constants v1.2
+[DLL] Adding contents of directory mods/Seabound's Essentials v1.0.4
+[DLL] Adding contents of directory mods/Mission fix
+[DLL] Adding contents of directory mods/Younger troy
+[DLL] Adding contents of directory mods/Character fix
+[DLL] Adding contents of directory mods/Cutscene Patch
+[DLL] Adding contents of directory mods/Arsenal impr ext
+[DLL] Unable to find directory --mods/Drug Effects Now With Juice!
+[DLL] Adding contents of directory mods/Correct Cups
+[DLL] Adding contents of directory mods/Many More Clothing Colors
+[DLL] Adding contents of directory mods/blcksoles
+[DLL] Adding contents of directory mods/Many More Tattoo Colors
+[DLL] Adding contents of directory mods/Natural Hair-Colour Studio v1.0
+[DLL] Unable to find directory --mods/Arsenal improved
+[DLL] Unable to find directory --mods/Sliders
+[DLL] Adding contents of directory mods/ReFabricated Patch
+[DLL] Adding contents of directory mods/Fixed ads sales
+[DLL] Adding contents of directory mods/ISV - Translated Text & Character Names
+[DLL] Unable to find directory --mods/SR1 Weather
+[DLL] Unable to find directory --mods/OGR
+[DLL] Unable to find directory --mods/weapon_all_weapon_mod
+[DLL] Adding contents of directory mods/Restored ''News Van'' Phone Number v1.0
+[DLL] Adding contents of directory mods/Troy fix
+[DLL] Adding contents of directory mods/Trees
+[DLL] Adding contents of directory mods/Tubular Distortion Bug Fix v1.0
+[DLL] Adding contents of directory mods/fixed glares
+[DLL] Adding contents of directory mods/fuzz restored
+[DLL] Adding contents of directory mods/Super UI
+[DLL] Adding contents of directory mods/Always Bustable
+[DLL] Adding contents of directory mods/SandboxPlusPlus
+[DLL] Adding contents of directory mods/JUICED - Credits
+[DLL] Adding contents of directory mods/JUICED - Chunk Fixes
+[DLL] Adding contents of directory mods/JUICED - Strings
+[DLL] Adding contents of directory mods/JUICED - Lua Libraries
+[DLL] Adding contents of directory mods/JUICED - TU3 Mission Fixes
+[DLL] Adding contents of directory mods/JUICED - Shaders
+[DLL] Adding contents of directory mods/JUICED - Animations
+[DLL] Adding contents of directory mods/JUICED - Textures
+[DLL] Adding contents of directory mods/JUICED - Vehicle Fixes
+[DLL] Adding contents of directory mods/Ultor Rising - Destructable Doors
+[DLL] Adding contents of directory mods/Ultor Rising - Pick Up Life Objects
+[DLL] Adding contents of directory mods/bridge test
+[DLL] Adding contents of directory mods
+[DLL] Adding contents of directory DLC
+[DLL] Adding contents of directory DLC\Animations
+[DLL] Adding contents of directory DLC\Audio
+[DLL] Adding contents of directory DLC\Characters
+[DLL] Adding contents of directory DLC\Characters\Models
+[DLL] Adding contents of directory DLC\Characters\Tables
+[DLL] Adding contents of directory DLC\Characters\Textures
+[DLL] Adding contents of directory DLC\Clothing
+[DLL] Adding contents of directory DLC\Clothing\Models
+[DLL] Adding contents of directory DLC\Clothing\Tables
+[DLL] Adding contents of directory DLC\Clothing\Textures
+[DLL] Adding contents of directory DLC\Cutscenes
+[DLL] Adding contents of directory DLC\Misc
+[DLL] Adding contents of directory DLC\Missions
+[DLL] Adding contents of directory DLC\Text
+[DLL] Adding contents of directory DLC\UI
+[DLL] Adding contents of directory DLC\Unlockables
+[DLL] Adding contents of directory DLC\Vehicles
+[DLL] Adding contents of directory DLC\Vehicles\Models
+[DLL] Adding contents of directory DLC\Vehicles\Tables
+[DLL] Adding contents of directory DLC\Vehicles\Textures
+[DLL] Adding contents of directory DLC\Weapons
+[DLL] No loose modpack_save.txt found; using the vanilla save namespace.
+[Debug] Possible loose file conflicts:
+[Debug]     bb-additivedecal1_s.fxo_pc
+[Debug]     bb-blend1-ns_c.fxo_pc
+[Debug]     bb-blend1-ns_mc.fxo_pc
+[Debug]     bb-blend1-ns_ms.fxo_pc
+[Debug]     bb-blend1-ns_s.fxo_pc
+[Debug]     bb-blend1_c.fxo_pc
+[Debug]     bb-blend1_mc.fxo_pc
+[Debug]     bb-blend1_ms.fxo_pc
+[Debug]     bb-blend1_s.fxo_pc
+[Debug]     bb-blend2-ns_c.fxo_pc
+[Debug]     bb-blend2-ns_mc.fxo_pc
+[Debug]     bb-blend2-ns_ms.fxo_pc
+[Debug]     bb-blend2-ns_s.fxo_pc
+[Debug]     bb-blend2_c.fxo_pc
+[Debug]     bb-blend2_mc.fxo_pc
+[Debug]     bb-blend2_ms.fxo_pc
+[Debug]     bb-blend2_s.fxo_pc
+[Debug]     bb-blendsimple1_c.fxo_pc
+[Debug]     bb-blendsimple1_mc.fxo_pc
+[Debug]     bb-blendsimple1_ms.fxo_pc
+[Debug]     bb-blendsimple1_s.fxo_pc
+[Debug]     bb-blendsimple2_c.fxo_pc
+[Debug]     bb-blendsimple2_mc.fxo_pc
+[Debug]     bb-blendsimple2_ms.fxo_pc
+[Debug]     bb-blendsimple2_s.fxo_pc
+[Debug]     bb-blendsimple3_c.fxo_pc
+[Debug]     bb-blendsimple3_mc.fxo_pc
+[Debug]     bb-blendsimple3_ms.fxo_pc
+[Debug]     bb-blendsimple3_s.fxo_pc
+[Debug]     bb-blendsimple4_c.fxo_pc
+[Debug]     bb-blendsimple4_mc.fxo_pc
+[Debug]     bb-blendsimple4_ms.fxo_pc
+[Debug]     bb-blendsimple4_s.fxo_pc
+[Debug]     bb-cloth1_c.fxo_pc
+[Debug]     bb-cloth1_mc.fxo_pc
+[Debug]     bb-cloth1_ms.fxo_pc
+[Debug]     bb-cloth1_s.fxo_pc
+[Debug]     bb-cloth2_c.fxo_pc
+[Debug]     bb-cloth2_mc.fxo_pc
+[Debug]     bb-cloth2_ms.fxo_pc
+[Debug]     bb-cloth2_s.fxo_pc
+[Debug]     bb-decal1_ms.fxo_pc
+[Debug]     bb-decal1_s.fxo_pc
+[Debug]     bb-flatreflect1_c.fxo_pc
+[Debug]     bb-flatreflect1_mc.fxo_pc
+[Debug]     bb-flatreflect1_s.fxo_pc
+[Debug]     bb-floatingdecal1_ms.fxo_pc
+[Debug]     bb-floatingdecal1_s.fxo_pc
+[Debug]     bb-glass1_c.fxo_pc
+[Debug]     bb-glass1_s.fxo_pc
+[Debug]     bb-glass3_c.fxo_pc
+[Debug]     bb-glass3_mc.fxo_pc
+[Debug]     bb-glass3_ms.fxo_pc
+[Debug]     bb-glass3_s.fxo_pc
+[Debug]     bb-makeup1_c.fxo_pc
+[Debug]     bb-makeup1_mc.fxo_pc
+[Debug]     bb-parallax1_c.fxo_pc
+[Debug]     bb-parallax1_mc.fxo_pc
+[Debug]     bb-parallax1_ms.fxo_pc
+[Debug]     bb-parallax1_s.fxo_pc
+[Debug]     bb-simple1_c.fxo_pc
+[Debug]     bb-simple1_mc.fxo_pc
+[Debug]     bb-simple1_ms.fxo_pc
+[Debug]     bb-simple1_s.fxo_pc
+[Debug]     bb-simple2_ms.fxo_pc
+[Debug]     bb-simple2_s.fxo_pc
+[Debug]     bb-simpledecal1_c.fxo_pc
+[Debug]     bb-simpledecal1_mc.fxo_pc
+[Debug]     bb-simpledecal1_ms.fxo_pc
+[Debug]     bb-simpledecal1_s.fxo_pc
+[Debug]     bb-simplediffusedecal_c.fxo_pc
+[Debug]     bb-simplediffusedecal_mc.fxo_pc
+[Debug]     bb-simplediffusedecal_ms.fxo_pc
+[Debug]     bb-simplediffusedecal_s.fxo_pc
+[Debug]     bb-standard-ns_c.fxo_pc
+[Debug]     bb-standard-ns_mc.fxo_pc
+[Debug]     bb-standard-ns_ms.fxo_pc
+[Debug]     bb-standard-ns_s.fxo_pc
+[Debug]     bb-standard_c.fxo_pc
+[Debug]     bb-standard_mc.fxo_pc
+[Debug]     bb-standard_ms.fxo_pc
+[Debug]     bb-standard_s.fxo_pc
+[Debug]     bb-street1_s.fxo_pc
+[Debug]     bb-streetsimple1_c.fxo_pc
+[Debug]     bb-streetsimple1_mc.fxo_pc
+[Debug]     bb-streetsimple1_ms.fxo_pc
+[Debug]     bb-streetsimple1_s.fxo_pc
+[Debug]     bb-tagging1_s.fxo_pc
+[Debug]     bb-tod-window1_s.fxo_pc
+[Debug]     bb-tod-window3_juiced_s.fxo_pc
+[Debug]     bb-tod-window3_s.fxo_pc
+[Debug]     bb-tod-window4_ms.fxo_pc
+[Debug]     bb-tod-window4_s.fxo_pc
+[Debug]     bb-treeleaves_s.fxo_pc
+[Debug]     bb-treetrunk_s.fxo_pc
+[Debug]     bon01-lightset.xtbl
+[Debug]     bon02-lightset.xtbl
+[Debug]     br01-02-lightset.xtbl
+[Debug]     br02-01-lightset.xtbl
+[Debug]     br02-02-lightset.xtbl
+[Debug]     br03-01-lightset.xtbl
+[Debug]     br04-01-lightset.xtbl
+[Debug]     br04-02-lightset.xtbl
+[Debug]     br05-01-lightset.xtbl
+[Debug]     br06-01-lightset.xtbl
+[Debug]     br08-01-lightset.xtbl
+[Debug]     br10-01-lightset.xtbl
+[Debug]     demo_derby_arena_lightset.xtbl
+[Debug]     drug_trafficking_hotels_lightset.xtbl
+[Debug]     fuzz-suburbs-lightset.xtbl
+[Debug]     heli-for-hire-barrio-lightset.xtbl
+[Debug]     heli-for-hire-trailerpark-lightset.xtbl
+[Debug]     insurance-fraud-museum-lightset.xtbl
+[Debug]     ro01-01-lightset.xtbl
+[Debug]     ro01-02-lightset.xtbl
+[Debug]     ro02-01-lightset.xtbl
+[Debug]     ro02-02-lightset.xtbl
+[Debug]     ro04-01-lightset.xtbl
+[Debug]     ro05-01-lightset.xtbl
+[Debug]     ro05-02-lightset.xtbl
+[Debug]     ro06-02-lightset.xtbl
+[Debug]     ro07-02-lightset.xtbl
+[Debug]     ro08-01-lightset.xtbl
+[Debug]     ro08-02-lightset.xtbl
+[Debug]     ro09-01-lightset.xtbl
+[Debug]     ro09-02-lightset.xtbl
+[Debug]     ro10-01-lightset.xtbl
+[Debug]     ro11-01-lightset.xtbl
+[Debug]     ro11-02-lightset.xtbl
+[Debug]     septic-avenger-redlight-lightset.xtbl
+[Debug]     sr-twotonediffuse_c.fxo_pc
+[Debug]     sr-twotonediffuse_mc.fxo_pc
+[Debug]     sr-twotonediffuse_ms.fxo_pc
+[Debug]     sr-twotonediffuse_s.fxo_pc
+[Debug]     sr2-hair2_c.fxo_pc
+[Debug]     sr2-hair2_mc.fxo_pc
+[Debug]     sr2-hair2_ms.fxo_pc
+[Debug]     sr2-hair2_s.fxo_pc
+[Debug]     sr2-hair3_c.fxo_pc
+[Debug]     sr2-hair3_mc.fxo_pc
+[Debug]     sr2-hair3_ms.fxo_pc
+[Debug]     sr2-hair3_s.fxo_pc
+[Debug]     sr2-illumscroll1_c.fxo_pc
+[Debug]     sr2-illumscroll1_mc.fxo_pc
+[Debug]     sr2-illumscroll1_ms.fxo_pc
+[Debug]     sr2-illumscroll1_s.fxo_pc
+[Debug]     sr2-mptagging_c.fxo_pc
+[Debug]     sr2-mptagging_mc.fxo_pc
+[Debug]     sr2-mptagging_ms.fxo_pc
+[Debug]     sr2-mptagging_s.fxo_pc
+[Debug]     sr2-rampingdecal1_ms.fxo_pc
+[Debug]     sr2-rampingdecal1_s.fxo_pc
+[Debug]     sr2-simple-tod-window4_c.fxo_pc
+[Debug]     sr2-simple-tod-window4_mc.fxo_pc
+[Debug]     sr2-simple-tod-window4_ms.fxo_pc
+[Debug]     sr2-simple-tod-window4_s.fxo_pc
+[Debug]     sr2-simplescroll1_c.fxo_pc
+[Debug]     sr2-simplescroll1_mc.fxo_pc
+[Debug]     sr2-simplescroll1_ms.fxo_pc
+[Debug]     sr2-simplescroll1_s.fxo_pc
+[Debug]     sr2-simplesign_c.fxo_pc
+[Debug]     sr2-simplesign_mc.fxo_pc
+[Debug]     sr2-simplesign_ms.fxo_pc
+[Debug]     sr2-simplesign_s.fxo_pc
+[Debug]     sr2-skin1_c.fxo_pc
+[Debug]     sr2-skin1_mc.fxo_pc
+[Debug]     sr2-twotonediffusedecal_c.fxo_pc
+[Debug]     sr2-twotonediffusedecal_mc.fxo_pc
+[Debug]     sr2-twotonediffusedecal_ms.fxo_pc
+[Debug]     sr2-twotonediffusedecal_s.fxo_pc
+[Debug]     sr2_skybox.chunk_pc
+[Debug]     sr2_skybox.g_chunk_pc
+[Debug]     ss01-01-lightset.xtbl
+[Debug]     ss01-02-lightset.xtbl
+[Debug]     ss02-01-lightset.xtbl
+[Debug]     ss02-02-lightset.xtbl
+[Debug]     ss03-01-lightset.xtbl
+[Debug]     ss03-02-lightset.xtbl
+[Debug]     ss04-01-lightset.xtbl
+[Debug]     ss04-02-lightset.xtbl
+[Debug]     ss05-02-lightset.xtbl
+[Debug]     ss06-01-lightset.xtbl
+[Debug]     ss06-02-lightset.xtbl
+[Debug]     ss07-01-lightset.xtbl
+[Debug]     ss07-02-lightset.xtbl
+[Debug]     ss08-01-lightset.xtbl
+[Debug]     ss08-02-lightset.xtbl
+[Debug]     ss09-01-lightset.xtbl
+[Debug]     ss10-02-lightset.xtbl
+[Debug]     ss11-01-lightset.xtbl
+[Debug]     ss11-collision-lightset.xtbl
+[Debug]     tsse01-02-lightset.xtbl
+[Debug]     tsse03-02-lightset.xtbl
+[Debug]     tsse04-01-lightset.xtbl
+[Debug]     tsse04-02-lightset.xtbl
+[Debug]     tssp01-02-lightset.xtbl
+[Debug]     tssp02-01-lightset.xtbl
+[Debug]     mod.ini
+[Debug]     character_color_pool.xtbl
+[Debug]     effects.xtbl
+[Debug]     items_3d.xtbl
+[Debug]     preload.tbl
+[Debug]     static_fr.cxt
+[Debug]     static_us.cxt
+[Debug]     weapons.xtbl
+[Debug]     hud_msg.lua
+[Debug]     credits.lua
+[Debug]     juiced.png
+[DLL] Patching GOG No FPS Limit.
+[INTERNAL] - 0X0x520fb3] C:\Users\ghrv_\AppData\Local\THQ\Saints Row 2
+[LOOSE_FILE] anims.vpp_pc
+[LOOSE_FILE] audio.vpp_pc
+[LOOSE_FILE] chunks1.vpp_pc
+[LOOSE_FILE] chunks2.vpp_pc
+[LOOSE_FILE] chunks3.vpp_pc
+[LOOSE_FILE] chunks4.vpp_pc
+[LOOSE_FILE] common.vpp_pc
+[LOOSE_FILE] cutscenes.vpp_pc
+[LOOSE_FILE] DLC\Cutscenes\dlc_cutscenes.vpp_pc
+[LOOSE_FILE] meshes.vpp_pc
+[LOOSE_FILE] music1.vpp_pc
+[LOOSE_FILE] music2.vpp_pc
+[LOOSE_FILE] music3.vpp_pc
+[LOOSE_FILE] music4.vpp_pc
+[LOOSE_FILE] pegs.vpp_pc
+[LOOSE_FILE] textures.vpp_pc
+[LOOSE_FILE] patch.vpp_pc
+Fossilize ERROR: Failed to parse ApplicationInfoFilter, letting recording go through.
+Fossilize INFO: Overriding serialization path: "C:\Program Files (x86)\Steam\steamapps\shadercache\9480\fozpipelinesv6\steamapprun_pipeline_cache".
+[D3D9] CreateDevice succeeded - Device created
+[LOOSE_FILE] shaders\tex_flat.vso_pc
+[LOOSE_FILE] shaders\tex_flat.pso_pc
+[LOOSE_FILE] shaders\transform_tex.vso_pc
+[LOOSE_FILE] shaders\tex.pso_pc
+[LOOSE_FILE] shaders\transform_notex.vso_pc
+[LOOSE_FILE] shaders\notex.pso_pc
+[LOOSE_FILE] shaders\lit_tex.vso_pc
+[LOOSE_FILE] shaders\lit_tex.pso_pc
+[LOOSE_FILE] shaders\lit_notex.vso_pc
+[LOOSE_FILE] shaders\lit_notex.pso_pc
+[LOOSE_FILE] shaders\2d_tex.vso_pc
+[LOOSE_FILE] shaders\2d_notex.vso_pc
+[LOOSE_FILE] shaders\notex_nolight.pso_pc
+[Mod] Found 4 unique resolutions for adapter 0:
+[Mod]   640x480
+[Mod]   1280x720
+[Mod]   1600x900
+[Mod]   1920x1080
+[Mempool] Patched interface_gpu size to 14155776
+[LUA Extended] Oh, Hi Mark
+[LUA Extended] Creating cache directory data from loose.txt
+[LUA Extended] Unable to find directory --mods/snow
+[LUA Extended] Unable to find directory --mods/BDxSWinterMod
+[LUA Extended] Adding contents of directory mods/Camera
+[LUA Extended] Adding contents of directory mods/BlingGFX
+[LUA Extended] Unable to find directory --mods/JUICED - FPS Camera
+[LUA Extended] Unable to find directory --mods/JUICED - Shaders old
+[LUA Extended] Unable to find directory --mods/f13 visual overhaul
+[LUA Extended] Unable to find directory --mods/AWO
+[LUA Extended] Unable to find directory --mods/GOTR
+[LUA Extended] Unable to find directory --mods/wave
+[LUA Extended] Unable to find directory --mods/Steelport in SR2
+[LUA Extended] Unable to find directory --mods/Restored Train Stations
+[LUA Extended] Unable to find directory --mods/M2M
+[LUA Extended] Unable to find directory --mods/JUICED - Model Fixes
+[LUA Extended] Unable to find directory --mods/JUICED - Fixed Moon Skybox
+[LUA Extended] Unable to find directory --mods/JUICED - Donor Glass Shader
+[LUA Extended] Unable to find directory --mods/PS3 Music
+[LUA Extended] Unable to find directory --mods/Black Parachute
+[LUA Extended] Adding contents of directory mods/SafetyDanceRestoration (SDR)
+[LUA Extended] Adding contents of directory mods/(Colour-Coded) Loading Screens v1.0
+[LUA Extended] Adding contents of directory mods/SR2 Shadows mod V1
+[LUA Extended] Adding contents of directory mods/QOL Constants v1.2
+[LUA Extended] Adding contents of directory mods/Seabound's Essentials v1.0.4
+[LUA Extended] Adding contents of directory mods/Mission fix
+[LUA Extended] Adding contents of directory mods/Younger troy
+[LUA Extended] Adding contents of directory mods/Character fix
+[LUA Extended] Adding contents of directory mods/Cutscene Patch
+[LUA Extended] Adding contents of directory mods/Arsenal impr ext
+[LUA Extended] Unable to find directory --mods/Drug Effects Now With Juice!
+[LUA Extended] Adding contents of directory mods/Correct Cups
+[LUA Extended] Adding contents of directory mods/Many More Clothing Colors
+[LUA Extended] Adding contents of directory mods/blcksoles
+[LUA Extended] Adding contents of directory mods/Many More Tattoo Colors
+[LUA Extended] Adding contents of directory mods/Natural Hair-Colour Studio v1.0
+[LUA Extended] Unable to find directory --mods/Arsenal improved
+[LUA Extended] Unable to find directory --mods/Sliders
+[LUA Extended] Adding contents of directory mods/ReFabricated Patch
+[LUA Extended] Adding contents of directory mods/Fixed ads sales
+[LUA Extended] Adding contents of directory mods/ISV - Translated Text & Character Names
+[LUA Extended] Unable to find directory --mods/SR1 Weather
+[LUA Extended] Unable to find directory --mods/OGR
+[LUA Extended] Unable to find directory --mods/weapon_all_weapon_mod
+[LUA Extended] Adding contents of directory mods/Restored ''News Van'' Phone Number v1.0
+[LUA Extended] Adding contents of directory mods/Troy fix
+[LUA Extended] Adding contents of directory mods/Trees
+[LUA Extended] Adding contents of directory mods/Tubular Distortion Bug Fix v1.0
+[LUA Extended] Adding contents of directory mods/fixed glares
+[LUA Extended] Adding contents of directory mods/fuzz restored
+[LUA Extended] Adding contents of directory mods/Super UI
+[LUA Extended] Adding contents of directory mods/Always Bustable
+[LUA Extended] Adding contents of directory mods/SandboxPlusPlus
+[LUA Extended] Adding contents of directory mods/JUICED - Credits
+[LUA Extended] Adding contents of directory mods/JUICED - Chunk Fixes
+[LUA Extended] Adding contents of directory mods/JUICED - Strings
+[LUA Extended] Adding contents of directory mods/JUICED - Lua Libraries
+[LUA Extended] Adding contents of directory mods/JUICED - TU3 Mission Fixes
+[LUA Extended] Adding contents of directory mods/JUICED - Shaders
+[LUA Extended] Adding contents of directory mods/JUICED - Animations
+[LUA Extended] Adding contents of directory mods/JUICED - Textures
+[LUA Extended] Adding contents of directory mods/JUICED - Vehicle Fixes
+[LUA Extended] Adding contents of directory mods/Ultor Rising - Destructable Doors
+[LUA Extended] Adding contents of directory mods/Ultor Rising - Pick Up Life Objects
+[LUA Extended] Adding contents of directory mods/bridge test
+[LUA Extended] Adding contents of directory mods
+[LOOSE_FILE] bitmaps_pc
+[Modding] Relocated 16660 bitmap entries into stable dynamic storage (32768 entry limit)
+[INTERNAL] - 0X0x520fb3] Initializing NAT system.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Initializing NAT system.
+[INTERNAL] - 0X0x520fb3] Cleared error.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Cleared error.
+[INTERNAL] - 0X0x520fb3] Set state to 1.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Set state to 1.
+[LOOSE_FILE] mods/JUICED - Shaders\shaders_pc
+[LOOSE_FILE] mods/BlingGFX\bb-additivedecal1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1-ns_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1-ns_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1-ns_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1-ns_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2-ns_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2-ns_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2-ns_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2-ns_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blend2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple2_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple2_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple3_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple3_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple3_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple4_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple4_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple4_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-blendsimple4_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-carpaint1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-carpaint1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-carpaint1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-carpaint1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-chrome1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-chrome1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-chrome1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-chrome1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth2_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth2_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-cloth2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-decal1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-decal1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-flatreflect1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-flatreflect1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-flatreflect1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-floatingdecal1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-floatingdecal1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-fresnelreflection1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-fresnelreflection1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-fresnelreflection1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-fresnelreflection1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass2_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass2_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass3_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass3_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass3_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-glass3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-kennygrass1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-lightcover1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-lightcover1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-lightcover1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-lightcover1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-makeup1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-makeup1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-moon_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-parallax1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-parallax1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-parallax1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-parallax1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-shorewaves1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-shorewaves2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-shorewaves3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple3_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple3_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple3_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simple3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simpledecal1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simpledecal1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simpledecal1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simpledecal1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplediffusedecal_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplediffusedecal_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplediffusedecal_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplediffusedecal_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplelit_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplelit_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplelit_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-simplelit_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard-ns_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard-ns_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard-ns_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard-ns_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-standard_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-street1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-streetsimple1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-streetsimple1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-streetsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-streetsimple1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-sun1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-sunglow1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tagging1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tattoo1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tattoo1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-terrain1-ns_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-terrain1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window3_juiced_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window4_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window4_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window4_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-tod-window4_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-treeleaves_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\bb-treetrunk_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-simpletwotonediffuse_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-simpletwotonediffuse_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-simpletwotonediffuse_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-simpletwotonediffuse_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-twotonediffuse_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-twotonediffuse_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-twotonediffuse_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr-twotonediffuse_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-al-ground-simplediffuse_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-al-ground-simplettdiffuse_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-al-ground-simple_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-cardiffuse1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-cardiffuse1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carpaint1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carpaint1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carpaintsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carpaintsimple1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-carsimple1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantpedestrian1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantpedestrian1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantpedestrian1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantpedestrian1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantvehicle1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantvehicle1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-distantvehicle1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair2_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair2_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair2_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair3_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair3_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair3_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-hair3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-illumscroll1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-illumscroll1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-illumscroll1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-illumscroll1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-mptagging_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-mptagging_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-mptagging_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-mptagging_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-rampingdecal1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-rampingdecal1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simple-tod-window3_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simple-tod-window4_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simple-tod-window4_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simple-tod-window4_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simple-tod-window4_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplediffuse1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplediffuse1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplediffuse1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplediffuse1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplescroll1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplescroll1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplescroll1_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplescroll1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplesign_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplesign_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplesign_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplesign_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplespecular_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplespecular_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplespecular_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-simplespecular_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-skin1_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-skin1_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-skyboxclouds1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-skyboxmountains1_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-skydome2_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-twotonediffusedecal_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-twotonediffusedecal_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-twotonediffusedecal_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-twotonediffusedecal_s.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-vanityplate_c.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-vanityplate_mc.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-vanityplate_ms.fxo_pc
+[LOOSE_FILE] mods/BlingGFX\sr2-vanityplate_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-water3_s.fxo_pc
+[LOOSE_FILE] shaders\resolve_depth.vso_pc
+[LOOSE_FILE] shaders\resolve_depth.pso_pc
+[LOOSE_FILE] mods/Super UI\static_ES.le_strings
+[LOOSE_FILE] mods/Super UI\static_IT.le_strings
+[LOOSE_FILE] mods/Super UI\static_ES.le_strings
+[LOOSE_FILE] mods/JUICED - Strings\patch_es.le_strings
+[LOOSE_FILE] DLC\Text\dlc_es.le_strings
+[LOOSE_FILE] mods/JUICED - Strings\juiced_ES.le_strings
+[LOOSE_FILE] mods/Super UI\static_ES.le_strings
+[LOOSE_FILE] mods/Arsenal impr ext\static_ES.cxt
+[LOOSE_FILE] mods/JUICED - Strings\juiced_ES.cxt
+[MSTRINGS] US fallback: 4064 normal + 0 pad strings from mods/ISV - Translated Text & Character Names\voice_script_US.cxt
+[LOOSE_FILE] mods/ISV - Translated Text & Character Names\voice_script_US.cxt
+[MSTRINGS] US fallback: 3 normal + 0 pad strings from mods/JUICED - Strings\juiced_US.cxt
+[LOOSE_FILE] mods/JUICED - Strings\juiced_US.cxt
+[LOOSE_FILE] mods/Arsenal impr ext\bitmap_sheetses.xtbl
+[XTBL] Removed ui_ctrl_360_btn_a from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_btn_a to ui_bms_01
+[XTBL] Removed ui_ctrl_360_btn_x from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_btn_x to ui_bms_01
+[XTBL] Removed ui_ctrl_ps3_btn_cross from ui_bms_10
+[XTBL] Successfully added ui_ctrl_ps3_btn_cross to ui_bms_01
+[XTBL] Removed ui_ctrl_360_dpad_lr from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_dpad_lr to ui_bms_00
+[XTBL] Removed ui_ctrl_360_dpad_ud from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_dpad_ud to ui_bms_00
+[XTBL] Successfully created ui_ctrl_pc_dpad_lr_juiced in ui_bms_10
+[XTBL] Successfully created ui_ctrl_pc_dpad_up_juiced in ui_bms_10
+[XTBL] XML modification completed for bitmap sheets
+[LOOSE_FILE] DLC\UI\dlc_bitmap_sheets.xtbl
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.xtbl
+[LOOSE_FILE] mods/Super UI\vint_lib.lua
+[LOOSE_FILE] mods/JUICED - Lua Libraries\juiced_vint_lib.lua
+[LUA Extended] LuaExtended: loaded mouse_ui.lua result=895483592
+[LUA] [SUI_BRIDGE_TRACE][UI] v8 UI entry loaded
+[LUA] [SUI_BRIDGE_TRACE][UI] API vint_dataitem_add_subscription=true
+[LUA Extended] LuaExtended: loaded sui_bridge_diag_ui.lua result=890743104
+[LUA] [SUI_BRIDGE_TRACE][UI] API vint_dataitem_get=true
+[LUA] [SUI_BRIDGE_TRACE][UI] API MemoryFind=true
+[LUA] [SUI_BRIDGE_TRACE][UI] API MemoryGetFieldAddress=true
+[LUA] [SUI_BRIDGE_TRACE][UI] API ReadU8=true ReadI32=true
+[LUA] [SUI_BRIDGE_TRACE][UI] HOOK installed for PAUSE_MAP_CURSOR and sr2_balance_meter
+[LUA] [SUI_BRIDGE_TRACE][UI] v8 purpose: verify UI-side MemoryFind and named-field reads after GS publisher starts
+[LUA] [SUI_GPS_BRIDGE][UI] v9 entry loaded; installing guarded HUD callback wrapper
+[LUA Extended] LuaExtended: loaded sui_gps_bridge_ui.lua result=890742464
+[LUA] [SUI_GPS_BRIDGE][UI] API vint_dataitem_add_subscription=true
+[LUA] [SUI_GPS_BRIDGE][UI] API vint_dataitem_get=true
+[LUA] [SUI_GPS_BRIDGE][UI] HOOK_INSTALLED; waiting for SuperUI PAUSE_MAP_CURSOR subscription
+[LOOSE_FILE] mods/Super UI\dialog_box.lua
+[LOOSE_FILE] mods/Super UI\dialog_box.lua
+[LUA] SuperUI for SR2 v2.9
+[LUA] SR2 is 2009 Version
+[LOOSE_FILE] mods/Super UI\tutorial.lua
+[LOOSE_FILE] mods/Super UI\tutorial.lua
+[LOOSE_FILE] mods/Super UI\menu_base.lua
+[LOOSE_FILE] mods/Super UI\menu_base.lua
+[LOOSE_FILE] mods/Super UI\pause_menu.lua
+[LOOSE_FILE] mods/Super UI\pause_menu.lua
+[LOOSE_FILE] mods/Super UI\main_menu.lua
+[LOOSE_FILE] mods/Super UI\main_menu.lua
+[LUA] Assigned new menu ID: 24
+[LUA] main_menu_init() called
+[LOOSE_FILE] mods/Super UI\sr2_city_missions.xtbl
+[LOOSE_FILE] DLC\Missions\sr2_city_missions_dlc.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\interface-backend.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\interface-backend.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\interface-backend.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\interface-backend.g_peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.g_peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.g_peg_pc
+[LOOSE_FILE] DLC\UI\ui_dlc.peg_pc
+[LOOSE_FILE] DLC\UI\ui_dlc.g_peg_pc
+[LOOSE_FILE] DLC\UI\ui_dlc.peg_pc
+[LOOSE_FILE] DLC\UI\ui_dlc.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\items_3d.xtbl
+[2026-12-29 00:12:40.033][T23748][SR2 Limit Adjuster] Items3D requested fixed cap 220, but xtbl needs 231. Promoting to 231
+[2026-12-29 00:12:40.033][T23748][SR2 Limit Adjuster] Patching items_3d with 6CEF20E8 count=231 capacity=231
+[2026-12-29 00:12:40.037][T23748][SR2 Limit Adjuster] customization_logos count 358
+[LOOSE_FILE] mods/Arsenal impr ext\unlockables.xtbl
+[LOOSE_FILE] DLC\Unlockables\dlc_unlockables.xtbl
+[2026-12-29 00:12:40.041][T23748][SR2 Limit Adjuster] Patching customization_logos with 6CF137F8 count=126 capacity=500
+Patched 0x0053A958 -> 0x6CF137F8 (offset +0x0)
+Patched 0x00605B0F -> 0x6CF137F8 (offset +0x0)
+Patched 0x00605B42 -> 0x6CF137F8 (offset +0x0)
+Patched 0x00605B6A -> 0x6CF137F8 (offset +0x0)
+Patched 0x00605C09 -> 0x6CF137F8 (offset +0x0)
+Patched 0x0062811B -> 0x6CF137F8 (offset +0x0)
+Patched 0x006B1DCD -> 0x6CF13828 (offset +0x30)
+Patched 0x006BAC05 -> 0x6CF138BC (offset +0xC4)
+Patched 0x006BC809 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BC840 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BC87F -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BC8CE -> 0x6CF138C0 (offset +0xC8)
+Patched 0x006BC8DD -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BC902 -> 0x6CF138C4 (offset +0xCC)
+Patched 0x006BC9D8 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BC9F8 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCC14 -> 0x6CF138BC (offset +0xC4)
+Patched 0x006BCD3F -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCDA1 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCE20 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCE60 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCEA0 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCEE0 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCF20 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCF60 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCF90 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BCFC0 -> 0x6CF137F8 (offset +0x0)
+Patched 0x006BD09D -> 0x6CF13828 (offset +0x30)
+Patched 0x006BD158 -> 0x6CF138C4 (offset +0xCC)
+Patched 0x006BD28F -> 0x6CF138BC (offset +0xC4)
+Patched 0x006BD2E7 -> 0x6CF13800 (offset +0x8)
+Patched 0x007504AE -> 0x6CF137F8 (offset +0x0)
+Patched 0x007622C5 -> 0x6CF137F8 (offset +0x0)
+Patched 0x00DA9B27 -> 0x6CF137F8 (offset +0x0)
+[LOOSE_FILE] mods/fixed glares\glares.xtbl
+[VINT] Parsed 19 cvint rules from mods/JUICED - Textures\cvint.dat
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\audio_banks.xtbl
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\MUS CUTCONTENT.xwb
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\MUS CUTCONTENT.xsb
+[LOOSE_FILE] DLC\Audio\dlc_audio_bank.xtbl
+[LOOSE_FILE] DLC\Audio\SR2_DLC.xwb
+[LOOSE_FILE] DLC\Audio\SR2_DLC.xsb
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\audio_boot.idx_map
+[LOOSE_FILE] [CModLoader Hook] DLC\Audio\dlc_audio_boot.idx_map
+[LOOSE_FILE] DLC\Audio\dlc_foley.xtbl
+[LOOSE_FILE] DLC\Audio\dlc_voice.xtbl
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\music.xtbl
+[LOOSE_FILE] DLC\Audio\voice_pc
+[LOOSE_FILE] mods/Always Bustable\gameplay_constants.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\effects.xtbl
+[LOOSE_FILE] DLC\Misc\dlc_effects.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\items_3d.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\items_inventory.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\dlc_items_inventory.xtbl
+[LOOSE_FILE] mods/Trees\trees.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\preload.tbl
+[LOOSE_FILE] mods/Arsenal impr ext\bazoom.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\bazoom.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_batwood.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon_gold.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon_gold.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon_gold.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon_gold.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10mag.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10mag.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10mag.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_mac_10mag.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9b.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12b.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12b.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12b.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_spas_12b.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_sniper.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_sniper.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_sniper.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_sniper.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_snipermag.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_snipermag.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_snipermag.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_snipermag.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_laser_rpg.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_laser_rpg.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_laser_rpg.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_laser_rpg.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\silenced_pistol.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\silenced_pistol.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\silenced_pistol.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\silenced_pistol.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\cognac.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\cognac.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\dolt45.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\dolt45.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\ginjuice.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\ginjuice.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\krystal.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\krystal.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_beretta.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_foamfinger.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_shotgun.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_skr-9.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_skr-9.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_skr-9.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_skr-9.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\p_tec9.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\saharafalcon.g_smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.smesh_pc
+[LOOSE_FILE] mods/Arsenal impr ext\shell.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\sodacupplastic.peg_pc
+[LOOSE_FILE] mods/Correct Cups\sodacupplastic.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\sodacupplastic.peg_pc
+[LOOSE_FILE] mods/Correct Cups\sodacupplastic.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.peg_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.peg_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\softdrink.g_smesh_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood.peg_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood.peg_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\american_boxwood_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree.peg_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree.peg_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\apple_tree_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum.peg_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum.peg_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\black_gum_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce.peg_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce.peg_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\blue_spruce_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen.peg_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen.peg_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\european_aspen_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar.peg_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar.peg_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\grey_poplar_3.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_1.spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_1.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak.peg_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak.peg_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak.g_peg_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_2.spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_2.g_spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_3.spt_pc
+[LOOSE_FILE] mods/BlingGFX\live_oak_3.g_spt_pc
+[LOOSE_FILE] preload_anim.tbl
+[LOOSE_FILE] mods/JUICED - Animations\cust_cs_chse_hair_face.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\cust_cs_stnd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_1h_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_1h_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_air.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_jump.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_land.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_pt_to_sd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_uniq_slp.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_angry.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_blank.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_death.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_death_b.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_disgusted.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_dopey.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_evil.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_fearful.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_grumpy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_happy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_haughty.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_inebriated.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_insane.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_joyful.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_mellow.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain_b.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain_c.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_quizzical.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_roguish.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sad.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_scared.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sleepy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_smarmy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sneer.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_surprised.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_fire.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_rload.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_to_rd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_air.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_jump.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_land.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_rd_fire.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_rd_to_sd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_sd_to_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ps_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ps_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_jog.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_torun.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_towlk.anim_pc
+[LOOSE_FILE] mods/Correct Cups\drugs.xtbl
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.peg_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.peg_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\grecian_juice.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.peg_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.peg_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\coffee.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.peg_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.peg_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.g_peg_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.g_smesh_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.smesh_pc
+[LOOSE_FILE] mods/Correct Cups\dong_tea.g_smesh_pc
+[LOOSE_FILE] mods/Restored ''News Van'' Phone Number v1.0\cell_phone.xtbl
+[LOOSE_FILE] mods/Super UI\interface_effects.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_follower_heads.xtbl
+[LOOSE_FILE] mods/Super UI\help_screen_categories.xtbl
+[LOOSE_FILE] mods/Super UI\help_screens.xtbl
+[LOOSE_FILE] mods/Camera\camera_free.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_character.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_dex_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_dex_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_dex_cha.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\ammo.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\weapons.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\dlc_weapons.xtbl
+[LOOSE_FILE] mods/Ultor Rising - Destructable Doors\level_objects.xtbl
+[LOOSE_FILE] mods/Character fix\character_color_pool.xtbl
+[LOOSE_FILE] mods/Natural Hair-Colour Studio v1.0\hair_color_pool.xtbl
+[LOOSE_FILE] mods/Many More Tattoo Colors\tattoo_color_pool.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vehicle_interaction_point_sets.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vi_enter.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vi_exit.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vi_ride.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vehicle_interaction_info.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vehicles.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_exoticsports07_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\plane_fighter02_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\sp_edf_scout1_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\truck_2dr_flatbed01_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\heli_fighter_02_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_sports08_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\sp_trike01_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\plane_stunt01_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_exoticsports08_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\bike_exotic02_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_4dr_classic03_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\boat_speed04_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_muscle05_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\heli_4dr_police03_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\truck_2dr_septic02_veh.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\dlc_vehicle_cameras.xtbl
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_exoticsports07.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\plane_fighter02.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\sp_edf_scout1.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\truck_2dr_flatbed01.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\heli_fighter_02.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_sports08.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\sp_trike01.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\plane_stunt01.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_exoticsports08.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\bike_exotic02.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\car_4dr_classic03.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\boat_speed04.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\car_2dr_muscle05.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\heli_4dr_police03.cvtf
+[LOOSE_FILE] DLC\Vehicles\Tables\truck_2dr_septic02.cvtf
+[INTERNAL] - 0X0x520fb3] File "dlc_spawn_info_groups.xtbl" does not exist.
+[INTERNAL] - 0X0x520fb3] File "dlc_spawn_info_groups.xtbl" does not exist.
+[INTERNAL] - 0X0x520fb3] File "dlc_spawn_info_categories.xtbl" does not exist.
+[INTERNAL] - 0X0x520fb3] File "dlc_spawn_info_categories.xtbl" does not exist.
+[LOOSE_FILE] mods/Arsenal impr ext\spawn_info_ranks.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_character.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_tera2_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_eric_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_dex_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_dex_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_dex_cha.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_character_design.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_tera2_des.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_tera2_des.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_tera2_des.xtbl
+[LOOSE_FILE] mods/Troy fix\npc_homie_Troy_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_character_presets.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_tera2_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_tera2_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_tera2_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_eric_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_eric_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_eric_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\npc_dex_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\snpc_dex_pre.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\cnpc_dex_pre.xtbl
+[INTERNAL] - 0X0x520fb3] Cleared error.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 132] CORE: Cleared error.
+[INTERNAL] - 0X0x520fb3] Initializing Modules.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 132] CORE: Initializing Modules.
+[INTERNAL] - 0X0x520fb3] Set state to 2.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 132] CORE: Set state to 2.
+[LOOSE_FILE] mods/Character fix\npc_shaundi.g_peg_pc
+[LOOSE_FILE] mods/Character fix\snpc_shaundi.g_peg_pc
+[LOOSE_FILE] mods/Character fix\cnpc_shaundi.g_peg_pc
+[LOOSE_FILE] mods/Younger troy\snpc_troy.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\cs_t3k.g_peg_pc
+[LOOSE_FILE] mods/Character fix\npc_shaundi_repair.g_peg_pc
+[LOOSE_FILE] mods/Character fix\snpc_shaundi_repair.g_peg_pc
+[LOOSE_FILE] mods/Character fix\cnpc_shaundi_repair.g_peg_pc
+[LOOSE_FILE] mods/Arsenal impr ext\cs_skr9.g_peg_pc
+[LOOSE_FILE] mods/Character fix\npc_zombiecarlos.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\npc_tera2.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\snpc_tera2.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\cnpc_tera2.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\npc_eric.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\snpc_eric.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\cnpc_eric.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\npc_dex.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\snpc_dex.g_peg_pc
+[LOOSE_FILE] DLC\Characters\Textures\cnpc_dex.g_peg_pc
+[LOOSE_FILE] DLC\Clothing\Tables\dlc_customization_items.xtbl
+[2026-12-29 00:12:43.273][T23748][SR2 Limit Adjuster] Patching customization_items with 7FC12008 count=1280 capacity=1280
+[LOOSE_FILE] DLC\Clothing\Tables\dlc_customization_items.xtbl
+[OUTFITS] GOTR not detected - IdolNinja's Funk not found
+[LOOSE_FILE] DLC\Clothing\Tables\dlc_customization_outfits.xtbl
+[LOOSE_FILE] DLC\Clothing\Tables\dlc_customization_stores.xtbl
+[LOOSE_FILE] mods/Natural Hair-Colour Studio v1.0\player_creation_hair_color.xtbl
+[LOOSE_FILE] mods/BlingGFX\time_of_day.xtbl
+[LOOSE_FILE] mods/BlingGFX\weather.xtbl
+[LOOSE_FILE] mods/BlingGFX\weather_time_of_day.xtbl
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\radio_groups.xtbl
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\radio.xtbl
+[LOOSE_FILE] DLC\Characters\Tables\dlc_homies.xtbl
+[LOOSE_FILE] mods/Super UI\stats.xtbl
+[CHEATS] GOTR not detected - Chainsaw Launcher not found
+[XTBL] All XTBL files processed. GOTR status: NOT DETECTED. Disabling hook.
+[LOOSE_FILE] mods/SafetyDanceRestoration (SDR)\music_store.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\store_weapons.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\ammo.xtbl
+[LOOSE_FILE] mods/Arsenal impr ext\unlockables.xtbl
+[LOOSE_FILE] DLC\Unlockables\dlc_unlockables.xtbl
+[Mod] Calling CreateDFEngine.
+[Mod] Found 128 billboard files
+[Debug] REPO: v9.3.2
+[2026-12-29 00:12:45.130][T23748][SR2 Limit Adjuster] ExtendedSaves: loaded 2 chunk(s) from save extension.
+[2026-12-29 00:12:45.131][T23748][SR2 Limit Adjuster] UnlockablesExt: queued checksum override for _1086210056045034033002122526223559
+[2026-12-29 00:12:45.134][T23748][SR2 Limit Adjuster] CribWeaponsExt: queued checksum override for _1086210056045034033002122526223559
+[LUA] Last Completed Mission: dlc03
+[LUA] Number of missions done set to: 56
+[LUA] [SUI_BRIDGE_TRACE][GS] v8 gameplay entry loaded
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemoryFind=true
+[LUA Extended] LuaExtended: loaded sui_bridge_diag_gs.lua result=890743064
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemoryCreate=true
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemoryPushU8=true
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemoryPushI32=true
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemoryAllocate=true
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemorySetU8=true
+[LUA] [SUI_BRIDGE_TRACE][GS] API MemorySetI32=true
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=1 operation=MemoryFind detail=ok=true handle=nil
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=2 operation=MemoryCreate detail=ok=true handle=1
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=3 operation=MemoryPushU8 detail=ok=true result=0
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=4 operation=MemoryPushU8 detail=ok=true result=1
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=5 operation=MemoryPushU8 detail=ok=true result=2
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=6 operation=MemoryPushU8 detail=ok=true result=3
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=7 operation=MemoryPushI32 detail=ok=true result=4
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=8 operation=MemoryAllocate detail=ok=true base=1822228480
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=9 operation=MemorySetU8 detail=ok=true result=true
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=10 operation=MemorySetU8 detail=ok=true result=true
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=11 operation=MemorySetU8 detail=ok=true result=true
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=12 operation=MemorySetU8 detail=ok=true result=true
+[LUA] [SUI_BRIDGE_TRACE][GS] TRACE seq=13 operation=MemorySetI32 detail=ok=true result=true
+[LUA] [SUI_BRIDGE_TRACE][GS] PASS publisher control marker=90 version=2 tick=1
+[LUA] sr2_city_init() called
+[LUA] sr2_city.lua: sr2_chaos.lua could not be found.
+[LUA] sr2_city.lua: sr2_gotr.lua could not be found.
+[LUA] sr2_city.lua: sr2_mission_skip.lua could not be found.
+[LUA] sr2_city.lua: sr2_open_city.lua could not be found.
+[LUA] sr2_qol_constants.lua: sr2_qol_constants_init() successfully called from sr2_city.lua!
+[LUA] sr2_qol_constants.lua: 'Player Movement Misc.' thread is running.
+[LUA] sr2_qol_constants.lua:     Human Shield Release = true
+[LUA] sr2_qol_constants.lua:     Sword Parrying = true
+[LUA] sr2_qol_constants.lua:     Swimming Extras = true
+[LUA] sr2_qol_constants.lua: 'Player Movement Ragdoll On Command' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice Cheer On Vehicle Jump' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Dismiss' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Notoriety Gain (Cops)' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Notoriety Gain (Gangs)' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Recruit' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Steal Vehicle' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice On Take Damage' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Voice Taunt On Fire Weapon' thread is running.
+[LUA] sr2_qol_constants.lua: 'Player Weapons Misc.' thread is running.
+[LUA] sr2_qol_constants.lua:     Discard Equipped Weapon = true
+[LUA] sr2_qol_constants.lua: 'Time Display' thread is running.
+[LUA] sr2_qol_constants.lua: 'Vehicle Choose Seat' thread is running.
+[LUA] sr2_qol_constants.lua: 'Vehicle Goodies' thread is running.
+[LUA] sr2_qol_constants.lua: 'Callback On Collision' thread is running.
+[LUA] sr2_qol_constants.lua:     Player Voice Backseat Driver = true (Frontseat Driver = true)
+[LUA] sr2_sandbox_plus_plus.lua: Gentlemen of the Row 1.9 Loaded
+[LUA] Cop drive-by enabled by default on sr2_sandbox_plus_plus.lua
+[INTERNAL] - 0X0x541d3e] sr2_chunk093_ALT_al
+[INTERNAL] - 0X0x541d3e] sr2_chunk104_ALT_al
+[INTERNAL] - 0X0x541d3e] sr2_chunk104_FIN_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab01_empty_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab03_empty_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab04_empty_al
+[2026-12-29 00:12:50.896][T20184][SR2 Limit Adjuster] UnlockablesExt: loaded 125 unlockables for <misc_unlockables> (0 missing checksums)
+[2026-12-29 00:12:50.897][T20184][SR2 Limit Adjuster] CribWeaponsExt: loaded 49 crib weapon entries for <misc_unlockables> (0 missing checksums, 0 current invalid names, save_count=78 current_count=78)
+[LUA] Loading Screen Exit
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=10 dataitem=sr2_balance_meter event=update callback=hud_balance_meter_change callback_is_global=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=11 name=sui_bridge_trace_balance_update count=1 values=false,0
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] MEMORY_FIND success handle=1 block=sui_bridge_diag_v2
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] MEMORY_READ seq=12 version=2,ready=1,gs_loaded=1,marker=90,tick=1 status=ok/ok/ok/ok/ok
+[LUA] [SUI_BRIDGE_TRACE][UI] OBSERVER_SUB dataitem=sr2_balance_meter event=update callback=sui_bridge_trace_balance_update ok=true result=nil
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=13 dataitem=PAUSE_MAP_CURSOR event=update callback=sui_gps_bridge_hud_cursor_update callback_is_global=true
+[LUA] [SUI_BRIDGE_TRACE][UI] OBSERVER_SUB dataitem=PAUSE_MAP_CURSOR event=update callback=sui_bridge_trace_cursor_update ok=true result=nil
+[LUA] [SUI_GPS_BRIDGE][UI] WRAP_REGISTERED dataitem=PAUSE_MAP_CURSOR original=hud_gps_cursor_update replacement=sui_gps_bridge_hud_cursor_update original_is_global=true registration=1
+[LUA] sr2_city_main() called
+[LUA] HUD status changed from -1 to 2
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=16 dataitem=PAUSE_MAP_CURSOR event=update callback=pause_map_cursor_update callback_is_global=true
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=17 name=sui_bridge_trace_cursor_update count=1 x=1.3533292076318e-005,y=-5.3769208534504e-006,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=18 name=sui_bridge_trace_cursor_update count=2 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=19 name=sui_bridge_trace_cursor_update count=3 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=20 name=sui_bridge_trace_cursor_update count=4 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=21 name=sui_bridge_trace_cursor_update count=5 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=22 name=sui_bridge_trace_cursor_update count=6 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=25 dataitem=PAUSE_MAP_CURSOR event=update callback=pause_map_cursor_update callback_is_global=true
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=26 name=sui_bridge_trace_cursor_update count=7 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=27 name=sui_bridge_trace_cursor_update count=8 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=28 name=sui_bridge_trace_cursor_update count=9 x=379.00003051758,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=29 name=sui_bridge_trace_cursor_update count=10 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=30 name=sui_bridge_trace_cursor_update count=11 x=379,y=287.5,gps=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=31 name=sui_bridge_trace_cursor_update count=12 x=379.00003051758,y=287.5,gps=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=32 name=sui_bridge_trace_cursor_update count=13 x=379,y=287.5,gps=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=35 dataitem=PAUSE_MAP_CURSOR event=update callback=pause_map_cursor_update callback_is_global=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=36 name=sui_bridge_trace_cursor_update count=14 x=378.99996948242,y=287.5,gps=false
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=37 name=sui_bridge_trace_cursor_update count=15 x=378.99993896484,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=38 name=sui_bridge_trace_cursor_update count=16 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=39 name=sui_bridge_trace_cursor_update count=17 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=40 name=sui_bridge_trace_cursor_update count=18 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=41 name=sui_bridge_trace_cursor_update count=19 x=378.99993896484,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=42 name=sui_bridge_trace_cursor_update count=20 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] SUPERUI_SUB seq=45 dataitem=PAUSE_MAP_CURSOR event=update callback=pause_map_cursor_update callback_is_global=true
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=46 name=sui_bridge_trace_cursor_update count=21 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=47 name=sui_bridge_trace_cursor_update count=22 x=378.99993896484,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=48 name=sui_bridge_trace_cursor_update count=23 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=49 name=sui_bridge_trace_cursor_update count=24 x=378.99996948242,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=50 name=sui_bridge_trace_cursor_update count=25 x=379,y=287.5,gps=false
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=51 name=sui_bridge_trace_cursor_update count=26 x=379,y=287.5,gps=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA] [SUI_BRIDGE_TRACE][UI] CALLBACK seq=52 name=sui_bridge_trace_cursor_update count=27 x=378.99996948242,y=287.5,gps=true
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
+[LUA Extended] ReadValue called from Lua source: =[C]
